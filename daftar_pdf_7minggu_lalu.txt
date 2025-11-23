@@ -1,0 +1,10 @@
+./marketing/documents/marketing_report.pdf
+./CompanyFiles/Marketing/Archives/laporan_keuangan_backup_.pdf
+./CompanyFiles/Marketing/Documents/laporan_keuangan.pdf
+./CompanyFiles/Engineering/Archives/design_spec_backup_.pdf
+./CompanyFiles/Engineering/Documents/design__spec.pdf
+./CompanyFiles/HR/Archives/cv_kandidat_backup_.pdf
+./CompanyFiles/HR/Documents/cv_kandidat.pdf
+./engineering/documents/engineering_design.pdf
+./fahri_backup/source_files/file2.pdf
+./fahri_backup/source_files/file1.pdf
